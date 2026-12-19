@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/sukantadas194.png" width="150" height="150" alt="Sukanta Das" style="border-radius:28%;">
+<img src="https://raw.githubusercontent.com/sukantadas194/sukantadas194/main/assets/profile-squircle.svg" width="150" height="150" alt="Sukanta Das">
 
 <h1>Sukanta Das</h1>
 
