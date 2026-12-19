@@ -1,21 +1,25 @@
 <div align="center">
 
-<img src="https://github.com/sukantadas194.png" width="150" height="150" alt="Sukanta Das GitHub profile photo" style="border-radius:50%;">
+<img src="https://github.com/sukantadas194.png" width="150" height="150" alt="Sukanta Das" style="border-radius:28%;">
 
 <h1>Sukanta Das</h1>
 
 <p>
-  <img src="https://img.shields.io/badge/IT%20Sales%20Professional-14213D?style=for-the-badge" alt="IT Sales Professional">
-  <img src="https://img.shields.io/badge/Independent%20Builder-1D3557?style=for-the-badge" alt="Independent Builder">
-  <img src="https://img.shields.io/badge/AI%20%26%20Automation%20Enthusiast-315C75?style=for-the-badge" alt="AI and Automation Enthusiast">
+  <img src="https://img.shields.io/badge/IT%20Sales%20Professional-C8753D?style=plastic&labelColor=33251D" alt="IT Sales Professional">
+  <img src="https://img.shields.io/badge/Independent%20Builder-C8753D?style=plastic&labelColor=33251D" alt="Independent Builder">
+  <img src="https://img.shields.io/badge/AI%20%26%20Automation%20Enthusiast-C8753D?style=plastic&labelColor=33251D" alt="AI and Automation Enthusiast">
 </p>
 
-<p><strong>Business • Technology • Creative Problem-Solving</strong></p>
+<p>
+  <img src="https://img.shields.io/badge/Business-C8753D?style=plastic&labelColor=33251D" alt="Business">
+  <img src="https://img.shields.io/badge/Technology-C8753D?style=plastic&labelColor=33251D" alt="Technology">
+  <img src="https://img.shields.io/badge/Creative%20Problem--Solving-C8753D?style=plastic&labelColor=33251D" alt="Creative Problem-Solving">
+</p>
 
 <p>
-  <a href="https://www.linkedin.com/in/sukanta-das-sales">LinkedIn</a> ·
-  <a href="https://linktr.ee/callme.sukanta">Linktree</a> ·
-  <a href="mailto:sukantadas.inbox@gmail.com">Email</a>
+  <a href="https://www.linkedin.com/in/sukanta-das-sales"><img src="https://img.shields.io/badge/LinkedIn-C8753D?style=plastic&logo=linkedin&logoColor=white&labelColor=33251D" alt="LinkedIn"></a>
+  <a href="https://linktr.ee/callme.sukanta"><img src="https://img.shields.io/badge/Linktree-C8753D?style=plastic&logo=linktree&logoColor=white&labelColor=33251D" alt="Linktree"></a>
+  <a href="mailto:sukantadas.inbox@gmail.com"><img src="https://img.shields.io/badge/Email-C8753D?style=plastic&logo=gmail&logoColor=white&labelColor=33251D" alt="Email"></a>
 </p>
 
 </div>
@@ -26,93 +30,68 @@ I enjoy learning by building—turning useful ideas into working tools and impro
 
 ---
 
-<h2><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/rocket.svg" width="25" height="25" align="absmiddle" alt=""> Featured Projects</h2>
+<h2><img src="https://raw.githubusercontent.com/sukantadas194/sukantadas194/main/assets/icons/rocket.svg" width="26" height="26" align="absmiddle" alt=""> Featured Projects</h2>
 
-<table>
-<tr>
-<td width="25%" align="center" valign="top">
-  <a href="https://github.com/sukantadas194/clawser">
-    <img src="https://raw.githubusercontent.com/sukantadas194/clawser/main/assets/clawser-logo.svg" width="116" alt="Clawser logo">
-  </a>
-</td>
-<td valign="top">
-  <h3><a href="https://github.com/sukantadas194/clawser">Clawser</a></h3>
-  <strong>AI-Powered Android Browser & MCP Automation</strong>
-  <p>An Android browser that lets AI assistants interact with real browser tabs and carry out useful web workflows through the Model Context Protocol (MCP).</p>
-  <ul>
-    <li>Connect AI assistants to browser workflows.</li>
-    <li>Parallel tab browsing, page reading and browser interaction.</li>
-    <li>Permission-based access and security controls.</li>
-    <li>Built with Kotlin, Mozilla GeckoView and Cloudflare Workers.</li>
-  </ul>
-  <sub>Android · Kotlin · MCP · AI Agents · Browser Automation · Cloudflare</sub>
-</td>
-</tr>
-<tr>
-<td colspan="2">
-  <a href="https://github.com/sukantadas194/clawser">
-    <img src="https://raw.githubusercontent.com/sukantadas194/clawser/main/assets/hero.svg" width="100%" alt="Clawser project presentation: an AI-ready Android browser">
-  </a>
-</td>
-</tr>
-</table>
+<div align="center">
+<a href="https://github.com/sukantadas194/clawser"><img src="https://raw.githubusercontent.com/sukantadas194/clawser/main/assets/clawser-logo.svg" width="112" alt="Clawser logo"></a>
+</div>
 
-<table>
-<tr>
-<td width="25%" align="center" valign="top">
-  <img src="https://raw.githubusercontent.com/sukantadas194/sukantadas194/main/assets/scriptbook-logo.svg" width="116" alt="ScriptBook logo">
-</td>
-<td valign="top">
-  <h3>ScriptBook</h3>
-  <strong>AI-Powered Sales Intelligence & Cold-Calling Workspace</strong>
-  <p>A sales productivity workspace that combines Google Sheets and Gemini AI to support prospect research, cold calls, pipeline updates and follow-ups.</p>
-  <ul>
-    <li>AI prospect research and pre-call briefs.</li>
-    <li>Call scripts, objection handling and call assistance.</li>
-    <li>Lead and pipeline management with two-way sheet sync.</li>
-    <li>CRM notes, follow-up drafts and sales reporting.</li>
-  </ul>
-  <sub>Google Apps Script · Google Sheets · Gemini AI · JavaScript · Workflow Automation</sub>
-  <p><a href="https://www.instagram.com/reel/Dgrhi-YSZo4">Watch the ScriptBook demo</a></p>
-</td>
-</tr>
-<tr>
-<td colspan="2">
-  <img src="https://raw.githubusercontent.com/sukantadas194/sukantadas194/main/assets/scriptbook-showcase.svg" width="100%" alt="ScriptBook product presentation graphic showing lead research, call copilot and pipeline workspace">
-  <p><sub>Project presentation graphic; illustrative interface, not a live application screenshot.</sub></p>
-</td>
-</tr>
-</table>
+<p align="center">
+<a href="https://github.com/sukantadas194/clawser"><img src="https://raw.githubusercontent.com/sukantadas194/clawser/main/assets/hero.svg" width="100%" alt="Clawser project presentation image"></a>
+</p>
 
-<table>
-<tr>
-<td width="25%" align="center" valign="top">
-  <img src="https://raw.githubusercontent.com/sukantadas194/sukantadas194/main/assets/axilens-logo.svg" width="116" alt="Axi.Lens logo">
-</td>
-<td valign="top">
-  <h3>Axi.Lens</h3>
-  <strong>AI-Powered B2B Sales Automation</strong>
-  <p>An enquiry-processing workflow designed to turn emails and unstructured documents into useful, CRM-ready sales information.</p>
-  <ul>
-    <li>Email enquiry classification and lead processing.</li>
-    <li>Information extraction from PDFs, spreadsheets and documents.</li>
-    <li>Company research and lead enrichment.</li>
-    <li>Product recommendations and AI-assisted email drafting.</li>
-  </ul>
-  <sub>Gmail Automation · AI · Document Processing · Lead Enrichment · Sales Operations</sub>
-</td>
-</tr>
-<tr>
-<td colspan="2">
-  <img src="https://raw.githubusercontent.com/sukantadas194/sukantadas194/main/assets/axilens-showcase.svg" width="100%" alt="Axi.Lens product presentation graphic showing enquiry triage, document extraction and lead enrichment">
-  <p><sub>Project presentation graphic; illustrative interface, not a live application screenshot.</sub></p>
-</td>
-</tr>
-</table>
+<h3><a href="https://github.com/sukantadas194/clawser">Clawser</a></h3>
+
+**AI-Powered Android Browser & MCP Automation**
+
+An Android browser that lets AI assistants interact with real browser tabs and carry out useful web workflows through the Model Context Protocol (MCP).
+
+- Connect AI assistants to browser workflows.
+- Parallel tab browsing, page reading and browser interaction.
+- Permission-based access and security controls.
+- Built with Kotlin, Mozilla GeckoView and Cloudflare Workers.
+
+<sub>Android · Kotlin · MCP · AI Agents · Browser Automation · Cloudflare</sub>
 
 ---
 
-<h2><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/code-2.svg" width="25" height="25" align="absmiddle" alt=""> Technologies & Interests</h2>
+<h3>ScriptBook</h3>
+
+**AI-Powered Sales Intelligence & Cold-Calling Workspace**
+
+A sales productivity workspace that combines Google Sheets and Gemini AI to support prospect research, cold calls, pipeline updates and follow-ups.
+
+- AI prospect research and pre-call briefs.
+- Call scripts, objection handling and call assistance.
+- Lead and pipeline management with two-way sheet sync.
+- CRM notes, follow-up drafts and sales reporting.
+
+<sub>Google Apps Script · Google Sheets · Gemini AI · JavaScript · Workflow Automation</sub>
+
+<p><a href="https://www.instagram.com/reel/Dgrhi-YSZo4">Watch the ScriptBook demo</a></p>
+
+<sub>LinkedIn does not currently expose a logo or project presentation image for ScriptBook, so no substitute artwork has been used.</sub>
+
+---
+
+<h3>Axi.Lens</h3>
+
+**AI-Powered B2B Sales Automation**
+
+An enquiry-processing workflow designed to turn emails and unstructured documents into useful, CRM-ready sales information.
+
+- Email enquiry classification and lead processing.
+- Information extraction from PDFs, spreadsheets and documents.
+- Company research and lead enrichment.
+- Product recommendations and AI-assisted email drafting.
+
+<sub>Gmail Automation · AI · Document Processing · Lead Enrichment · Sales Operations</sub>
+
+<sub>LinkedIn does not currently expose a logo or project presentation image for Axi.Lens, so no substitute artwork has been used.</sub>
+
+---
+
+<h2><img src="https://raw.githubusercontent.com/sukantadas194/sukantadas194/main/assets/icons/code.svg" width="26" height="26" align="absmiddle" alt=""> Technologies & Interests</h2>
 
 | Area | Technologies |
 |---|---|
@@ -126,7 +105,7 @@ I enjoy learning by building—turning useful ideas into working tools and impro
 
 ---
 
-<h2><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/briefcase-business.svg" width="25" height="25" align="absmiddle" alt=""> Professional Background</h2>
+<h2><img src="https://raw.githubusercontent.com/sukantadas194/sukantadas194/main/assets/icons/briefcase.svg" width="26" height="26" align="absmiddle" alt=""> Professional Background</h2>
 
 **Business Development Executive · SDR / BDR · International IT Sales**
 
@@ -136,7 +115,7 @@ I enjoy connecting business challenges with technology-driven solutions.
 
 ---
 
-<h2><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/graduation-cap.svg" width="25" height="25" align="absmiddle" alt=""> Education</h2>
+<h2><img src="https://raw.githubusercontent.com/sukantadas194/sukantadas194/main/assets/icons/graduation.svg" width="26" height="26" align="absmiddle" alt=""> Education</h2>
 
 - **B.Tech — Electrical, Electronics and Communications Engineering**  
   Jalpaiguri Government Engineering College
@@ -145,7 +124,7 @@ I enjoy connecting business challenges with technology-driven solutions.
 
 ---
 
-<h2><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/award.svg" width="25" height="25" align="absmiddle" alt=""> Certifications</h2>
+<h2><img src="https://raw.githubusercontent.com/sukantadas194/sukantadas194/main/assets/icons/award.svg" width="26" height="26" align="absmiddle" alt=""> Certifications</h2>
 
 - [Salesforce — Prospecting to Improve Sales](https://trailhead.salesforce.com/content/learn/modules/prospecting-to-improve-sales)
 - [LinkedIn Sales Navigator — Essentials](https://verify.skilljar.com/c/w88mkoxwf3qf)
@@ -154,27 +133,25 @@ I enjoy connecting business challenges with technology-driven solutions.
 
 ---
 
-<h2><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/globe.svg" width="25" height="25" align="absmiddle" alt=""> Connect With Me</h2>
+<h2><img src="https://raw.githubusercontent.com/sukantadas194/sukantadas194/main/assets/icons/globe.svg" width="26" height="26" align="absmiddle" alt=""> Connect With Me</h2>
 
 <div align="center">
-
-<a href="https://www.linkedin.com/in/sukanta-das-sales">LinkedIn</a> ·
-<a href="https://www.instagram.com/callme.sukanta/">Instagram</a> ·
-<a href="https://www.facebook.com/sukantadas194">Facebook</a> ·
-<a href="https://www.youtube.com/channel/UCwJGP1jGqVpmaeUIuihCchw">YouTube</a> ·
-<a href="https://linktr.ee/callme.sukanta">Linktree</a> ·
-<a href="https://www.instagram.com/shaan.artworld/">Shaan Artworld</a> ·
-<a href="mailto:sukantadas.inbox@gmail.com">Email</a>
-
+  <a href="https://www.linkedin.com/in/sukanta-das-sales"><img src="https://img.shields.io/badge/LinkedIn-C8753D?style=plastic&logo=linkedin&logoColor=white&labelColor=33251D" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/callme.sukanta/"><img src="https://img.shields.io/badge/Instagram-C8753D?style=plastic&logo=instagram&logoColor=white&labelColor=33251D" alt="Instagram"></a>
+  <a href="https://www.facebook.com/sukantadas194"><img src="https://img.shields.io/badge/Facebook-C8753D?style=plastic&logo=facebook&logoColor=white&labelColor=33251D" alt="Facebook"></a>
+  <a href="https://www.youtube.com/channel/UCwJGP1jGqVpmaeUIuihCchw"><img src="https://img.shields.io/badge/YouTube-C8753D?style=plastic&logo=youtube&logoColor=white&labelColor=33251D" alt="YouTube"></a>
+  <a href="https://linktr.ee/callme.sukanta"><img src="https://img.shields.io/badge/Linktree-C8753D?style=plastic&logo=linktree&logoColor=white&labelColor=33251D" alt="Linktree"></a>
+  <a href="https://www.instagram.com/shaan.artworld/"><img src="https://img.shields.io/badge/Shaan%20Artworld-C8753D?style=plastic&logo=instagram&logoColor=white&labelColor=33251D" alt="Shaan Artworld"></a>
+  <a href="mailto:sukantadas.inbox@gmail.com"><img src="https://img.shields.io/badge/Email-C8753D?style=plastic&logo=gmail&logoColor=white&labelColor=33251D" alt="Email"></a>
 </div>
 
 ---
 
-<h2><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/palette.svg" width="25" height="25" align="absmiddle" alt=""> Beyond Technology</h2>
+<h2><img src="https://raw.githubusercontent.com/sukantadas194/sukantadas194/main/assets/icons/palette.svg" width="26" height="26" align="absmiddle" alt=""> Beyond Technology</h2>
 
 I'm an artist at heart, curious by nature and a creator by choice. My interests extend into art, design, photography, music and exploring new ideas. I enjoy bringing creative thinking into technical problem-solving.
 
-<h2><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/handshake.svg" width="25" height="25" align="absmiddle" alt=""> Open to</h2>
+<h2><img src="https://raw.githubusercontent.com/sukantadas194/sukantadas194/main/assets/icons/handshake.svg" width="26" height="26" align="absmiddle" alt=""> Open to</h2>
 
 - AI and automation projects.
 - Collaboration with independent builders and developers.
