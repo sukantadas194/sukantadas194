@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150">
+  <defs>
+    <clipPath id="squircle">
+      <path d="M75 0 C103 0 120 0 135 15 C150 30 150 47 150 75 C150 103 150 120 135 135 C120 150 103 150 75 150 C47 150 30 150 15 135 C0 120 0 103 0 75 C0 47 0 30 15 15 C30 0 47 0 75 0 Z"/>
+    </clipPath>
+  </defs>
+  <image href="https://github.com/sukantadas194.png" width="150" height="150" preserveAspectRatio="xMidYMid slice" clip-path="url(#squircle)"/>
+</svg>
