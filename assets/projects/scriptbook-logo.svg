@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192"><title>ScriptBook</title><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7C5CFF"/><stop offset="1" stop-color="#2B5BFF"/></linearGradient>
+<linearGradient id="in" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#14122A"/><stop offset="1" stop-color="#05050C"/></linearGradient></defs>
+<rect x="4" y="4" width="184" height="184" rx="46" fill="url(#bg)"/>
+<rect x="12" y="12" width="168" height="168" rx="40" fill="url(#in)"/>
+<g transform="translate(34 50) scale(4)" fill="#fff"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z" transform="scale(.82)"/></g>
+<path d="M134 34 C136 48 140 52 154 54 C140 56 136 60 134 74 C132 60 128 56 114 54 C128 52 132 48 134 34Z" fill="#fff"/>
+<path d="M156 76 C157 83 159 85 166 86 C159 87 157 89 156 96 C155 89 153 87 146 86 C153 85 155 83 156 76Z" fill="#fff"/>
+</svg>

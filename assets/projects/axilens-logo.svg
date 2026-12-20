@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192"><title>Axi.Lens</title><defs>
+<linearGradient id="o" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FF8A1F"/><stop offset="1" stop-color="#F25A0A"/></linearGradient>
+<linearGradient id="r" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#55565B"/><stop offset="1" stop-color="#2E2F33"/></linearGradient></defs>
+<rect x="4" y="4" width="184" height="184" rx="44" fill="#FFFFFF" stroke="#E7E3DF" stroke-width="3"/>
+<circle cx="88" cy="88" r="52" fill="none" stroke="url(#r)" stroke-width="15"/>
+<path d="M124 124 L154 154" stroke="#2E2F33" stroke-width="18" stroke-linecap="round"/>
+<path d="M88 46 L62 122 H78 L84 104 H104 L118 136 H136 L108 52 Z M88 72 L99 92 H82 Z" fill="url(#o)" fill-rule="evenodd"/>
+<path d="M58 98 H118" stroke="#2E2F33" stroke-width="0"/>
+</svg>
