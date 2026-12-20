@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="227" height="46" viewBox="0 0 227 46"><title>Independent Builder</title><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFB52E"/><stop offset="1" stop-color="#FF4A00"/></linearGradient>
+<linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2A1E18"/><stop offset="1" stop-color="#16110E"/></linearGradient></defs>
+<rect x="1" y="1" width="225" height="44" rx="22" fill="url(#b)" stroke="url(#g)" stroke-width="1.6"/>
+<rect x="8" y="7" width="32" height="32" rx="16" fill="url(#g)"/>
+<g transform="translate(15 14) scale(.75)" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></g>
+<text x="52" y="28.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#FFE6D3" letter-spacing=".2">Independent Builder</text></svg>
